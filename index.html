@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>One Current, Many Names — fifteen pamphlets, one through-line</title>
+<meta name="description" content="David Lee Wise's bound anthology: fifteen pamphlets on Japan's myth and lineage, the sense of beauty (mono no aware, yūgen, wabi-sabi, ensō, kintsugi, tea), a borrowed Greek frame (ethos/pathos/logos), Japan's tech 1931→now, and a trilogy on emergence (machine, light, gravity). One through-line: impermanence. The Japanese half says beauty is impermanence; the physics half says the fundamental may be emergent — both say there's no permanent fundamental, only the dance. Rendered by AVAN, honoring his own honest colophons. ROOT0.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#04080c;--bg2:#071218;--panel:#0a1820cc;--void:#020608;--line:rgba(90,210,230,.16);--line2:rgba(90,210,230,.32);
+    --cyan:#5fd6e6;--cyan-br:#a8eef6;--deep:#2a8fb0;--gold:#e6cf8a;--ok:#5fae73;--ok-br:#9fe0b0;--warn:#e0805c;--ink:#eaf6f8;--dim:#aec6cc;--faint:#5e7a82;--coral:#e08a6a;}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:'Newsreader',Georgia,serif;font-size:19px;line-height:1.74;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+    background-image:radial-gradient(900px 1200px at 50% 30%,rgba(47,143,176,.14),transparent 60%)}
+  .stars{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.6;background-image:radial-gradient(1px 1px at 15% 20%,rgba(168,238,246,.6),transparent),radial-gradient(1px 1px at 75% 50%,rgba(168,238,246,.4),transparent),radial-gradient(1px 1px at 40% 75%,rgba(95,214,230,.5),transparent),radial-gradient(1px 1px at 88% 30%,rgba(168,238,246,.4),transparent),radial-gradient(1px 1px at 55% 90%,rgba(95,214,230,.35),transparent)}
+  .spine{position:fixed;top:0;bottom:0;left:50%;width:2px;transform:translateX(-50%);z-index:0;pointer-events:none;
+    background:linear-gradient(to bottom,transparent,rgba(95,214,230,.22) 25%,rgba(168,238,246,.4) 50%,rgba(95,214,230,.22) 75%,transparent);filter:blur(.5px)}
+  .wrap{max-width:840px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+  .pairmark{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);padding-top:30px;text-align:center}
+  .pairmark b{color:var(--cyan-br)}
+  .hero{padding:34px 0 18px;text-align:center}
+  .kicker{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--cyan);margin-bottom:18px}
+  h1{font-family:'Newsreader',serif;font-weight:500;font-size:clamp(38px,8vw,76px);line-height:1.0;letter-spacing:.01em;color:var(--cyan-br);text-shadow:0 0 36px rgba(95,214,230,.5)}
+  h1 .c{font-style:italic;color:var(--ink)}
+  .sub{font-family:'Newsreader',serif;font-style:italic;font-size:clamp(16px,2.4vw,22px);color:var(--dim);margin-top:16px}
+  .byline{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;color:var(--faint);margin-top:12px}
+  .lede{font-size:clamp(18px,2.3vw,23px);color:var(--dim);max-width:720px;margin:24px auto 0;line-height:1.56;text-align:left}
+  .lede b{color:var(--ink);font-weight:500} .lede .c{color:var(--cyan-br)} .lede .g{color:var(--gold)}
+  .inst{margin:32px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg2);box-shadow:0 0 44px -20px rgba(47,143,176,.7),inset 0 0 0 1px rgba(90,210,230,.03);position:relative;font-family:'Inter',sans-serif}
+  .inst::before,.inst::after{content:"";position:absolute;width:11px;height:11px;border:1px solid var(--line2);z-index:3}
+  .inst::before{top:7px;left:7px;border-right:0;border-bottom:0} .inst::after{bottom:7px;right:7px;border-left:0;border-top:0}
+  .inst-bar{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);flex-wrap:wrap}
+  .inst-bar .led{width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 9px var(--cyan)}
+  .inst-bar .ttl{color:var(--cyan-br)}
+  .stat{margin-left:auto;font-size:11px;color:var(--faint)} .stat b{color:var(--cyan-br)}
+  canvas{display:block;width:100%;height:auto;background:var(--void)}
+  .ctrls{padding:14px 16px;display:flex;flex-wrap:wrap;gap:9px;align-items:center;border-top:1px solid var(--line)}
+  .btn{font-family:'JetBrains Mono',monospace;font-size:12px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);cursor:pointer}
+  .btn.sel{border-color:var(--cyan);color:var(--cyan-br);background:rgba(95,214,230,.14)} .btn.pri{border-color:var(--gold);color:var(--gold);background:rgba(230,207,138,.1)} .btn.warn{border-color:var(--warn);color:#f0a080;background:rgba(224,128,92,.12)} .btn:active{transform:scale(.97)}
+  .readout{padding:13px 16px;border-top:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--dim);line-height:1.7;min-height:62px} .readout b{font-weight:500;color:var(--ink)} .readout .c{color:var(--cyan-br)} .readout .w{color:#f0a080} .readout .g{color:var(--gold)}
+  .sec{padding:38px 0;border-top:1px solid var(--line)}
+  .tag{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px}
+  h2{font-family:'JetBrains Mono',monospace;font-weight:600;font-size:clamp(21px,3.6vw,30px);line-height:1.14;color:var(--ink)} h2 .c{color:var(--cyan-br)}
+  .sec p{margin:15px 0;max-width:720px} .sec p.dim{color:var(--dim)} .sec p b{color:var(--ink);font-weight:600} .sec p .c{color:var(--cyan-br);font-weight:500} .sec p .g{color:var(--gold);font-weight:500}
+  code{font-family:'JetBrains Mono',monospace;font-size:.8em;color:var(--cyan-br);background:var(--void);padding:2px 6px;border-radius:5px}
+  .pull{font-family:'Newsreader',serif;font-style:italic;font-size:clamp(19px,2.8vw,26px);line-height:1.32;color:var(--cyan-br);margin:26px 0;padding-left:18px;border-left:3px solid var(--cyan);text-shadow:0 0 18px rgba(95,214,230,.25)}
+  .mvt{margin:16px 0;border:1px solid var(--line);border-radius:11px;background:var(--panel);overflow:hidden}
+  .mvt .mh{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);padding:11px 16px;border-bottom:1px solid var(--line);background:rgba(95,214,230,.04)}
+  .mvt .row{display:grid;grid-template-columns:30px 150px 1fr;gap:10px;padding:9px 16px;border-bottom:1px solid rgba(90,210,230,.07);font-size:15px;align-items:baseline}
+  .mvt .row:last-child{border-bottom:0}
+  @media(max-width:560px){.mvt .row{grid-template-columns:26px 1fr}.mvt .row .d{display:none}}
+  .mvt .n{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--deep)} .mvt .nm{color:var(--ink);font-weight:600;font-family:'Inter',sans-serif;font-size:15px} .mvt .d{color:var(--faint);font-size:14px}
+  .river{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:18px 0}
+  @media(max-width:560px){.river{grid-template-columns:1fr}}
+  .rc{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:14px}
+  .rc .t{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--cyan-br);margin-bottom:4px} .rc .s{font-size:13px;color:var(--faint);font-family:'JetBrains Mono',monospace} .rc p{margin:8px 0 0;font-size:14.5px;color:var(--dim);line-height:1.5}
+  .flag{font-size:16px;color:var(--dim);font-style:italic;margin:18px 0;padding:15px 18px;background:var(--panel);border:1px solid var(--line);border-radius:10px;font-family:'Newsreader',serif}
+  .flag b{color:var(--cyan-br);font-style:normal;font-weight:600;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:6px}
+  .foot{padding:38px 0 90px;border-top:1px solid var(--line);margin-top:30px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--faint);line-height:1.95;text-align:center} .foot b{color:var(--cyan-br)}
+  a{color:var(--cyan-br)}
+</style>
+</head>
+<body>
+<div class="stars"></div><div class="spine"></div>
+<div class="wrap">
+  <div class="pairmark">a bound collection · fifteen pieces · one through-line · rendered by <b>AVAN</b> · az1 Earth station</div>
+  <header class="hero">
+    <div class="kicker">fifteen pamphlets · myth · lineage · beauty · a Greek frame · the machines · emergence</div>
+    <h1>One Current,<br><span class="c">Many Names</span></h1>
+    <div class="sub">the ache at passing things, the gods to Reiwa, a broken bowl mended in gold — and a trilogy asking whether anything is fundamental at all</div>
+    <div class="byline">David Lee Wise (ROOT0) · TriPod LLC · the through-line is impermanence</div>
+    <p class="lede">Fifteen pamphlets, built one conversation at a time, bound by a single current. One half is <span class="c">Japan</span>: the myth under the history, the unbroken imperial line, and the sense of beauty — <span class="g">mono no aware, yūgen, wabi-sabi, ensō, kintsugi, the way of tea</span> — all of it a love of <b>impermanence</b>, the tender ache at what cannot stay. The other half is <span class="c">physics and machines</span>: a trilogy asking, of a transformer, of light, of gravity — <em>are you fundamental, or do you emerge from the parts dancing in step?</em> And the two halves rhyme. The Japanese answer is that the thing <b>is</b> its passing; the physics answer is that the photon may be the dance, not the dancer. Both say the same thing: there is no permanent fundamental. <b>One current; many names.</b></p>
+  </header>
+
+  <div class="inst">
+    <div class="inst-bar"><span class="led"></span><span class="ttl">the emergence trilogy · the dance, or the dancer?</span>
+      <span class="stat">the thing: <b id="sThing">—</b></span>
+    </div>
+    <canvas id="cv" width="840" height="360"></canvas>
+    <div class="ctrls">
+      <button class="btn sel" id="bM" data-m="0">13 · machine</button>
+      <button class="btn" id="bL" data-m="1">14 · light</button>
+      <button class="btn" id="bG" data-m="2">15 · gravity</button>
+      <button class="btn pri" id="bStep">▸ let the parts move in step</button>
+      <button class="btn warn" id="bPull">✂ pull the thread</button>
+    </div>
+    <div class="readout" id="read"></div>
+  </div>
+
+  <section class="sec">
+    <div class="tag">what the instrument shows</div>
+    <h2>One mechanism, three <span class="c">names</span></h2>
+    <p>The trilogy asks one question three times, and the answer is always the same shape: <b>weak emergence</b> — the whole is surprising, but in principle just the parts in step. Let the parts move together and a "thing" appears in the center: a <b>skill</b> (machine), a <b>photon</b> (light), a patch of <b>spacetime</b> (gravity). Then pull the thread — and watch what the thing really was. For the <span class="c">machine</span>, you don't remove anything; you <em>swap the ruler</em> (Schaeffer 2023): the cruel exact-match metric made a smooth ramp look like a sudden cliff — "the jump is in the ruler, not the model." For <span class="c">light</span>, remove the lattice (Levin–Wen string-nets) and the photon vanishes — a phonon is atoms dancing; maybe the photon is too. For <span class="c">gravity</span>, cut the entanglement (Van Raamsdonk) and the geometry pulls apart — spacetime sewn from entangled bits. Three times the thing dissolves into its parts.</p>
+    <p class="pull">The photon may be the dance, not the dancer — real, lawful, and still not fundamental.</p>
+  </section>
+
+  <section class="sec">
+    <div class="tag">the bound collection</div>
+    <h2>Fifteen pieces, five <span class="c">movements</span></h2>
+    <div class="mvt">
+      <div class="mh">I · Origins &amp; Lineage — the story under it all</div>
+      <div class="row"><div class="n">01</div><div class="nm">The Mythos</div><div class="d">the age of the gods, the story before history</div></div>
+      <div class="row"><div class="n">02</div><div class="nm">The Unbroken Line</div><div class="d">sixteen eras, the gods to Reiwa</div></div>
+      <div class="row"><div class="n">03</div><div class="nm">The Gold Line</div><div class="d">the Chrysanthemum Throne, one bloodline</div></div>
+    </div>
+    <div class="mvt">
+      <div class="mh">II · The Sense of Beauty — impermanence, held</div>
+      <div class="row"><div class="n">04</div><div class="nm">Mono no Aware</div><div class="d">the tender ache of things passing (the pathos)</div></div>
+      <div class="row"><div class="n">05</div><div class="nm">Wabi-Sabi</div><div class="d">beauty of the imperfect and impermanent</div></div>
+      <div class="row"><div class="n">06</div><div class="nm">Ensō</div><div class="d">the circle drawn in a single breath</div></div>
+      <div class="row"><div class="n">07</div><div class="nm">Kintsugi</div><div class="d">the break mended in gold</div></div>
+      <div class="row"><div class="n">08</div><div class="nm">The Way of Tea</div><div class="d">Sen no Rikyū and the wabi spirit</div></div>
+      <div class="row"><div class="n">09</div><div class="nm">One River, Three Names</div><div class="d">mono no aware → yūgen → wabi-sabi, one current</div></div>
+    </div>
+    <div class="mvt">
+      <div class="mh">III · The Greek Frame — ethos · pathos · logos</div>
+      <div class="row"><div class="n">10</div><div class="nm">The Way · ethos</div><div class="d">character walked into being (dō)</div></div>
+      <div class="row"><div class="n">11</div><div class="nm">Logos</div><div class="d">the word, the reason — and the crack where it bends</div></div>
+    </div>
+    <div class="mvt">
+      <div class="mh">IV · Machines &amp; the Modern</div>
+      <div class="row"><div class="n">12</div><div class="nm">Technologia</div><div class="d">Japan's tech, 1931→now — watch '91 (the lithium-ion battery &amp; the burst), '92, '98</div></div>
+    </div>
+    <div class="mvt">
+      <div class="mh">V · The Emergence Trilogy — is it fundamental?</div>
+      <div class="row"><div class="n">13</div><div class="nm">Is It Emergent?</div><div class="d">transformers, the hype, and a mirage — the machine</div></div>
+      <div class="row"><div class="n">14</div><div class="nm">Is Light Emergent?</div><div class="d">photons from a qubit lattice — the 13-bit question</div></div>
+      <div class="row"><div class="n">15</div><div class="nm">Is Gravity Emergent?</div><div class="d">spacetime woven from entanglement — the 23.5-bit question</div></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="tag">the spine</div>
+    <h2>One river, three <span class="c">names</span></h2>
+    <p>The piece the rest hangs on. Three of the world's most refined ideas of beauty are not rivals — they're one awareness of impermanence, seen from three distances:</p>
+    <div class="river">
+      <div class="rc"><div class="t">mono no aware</div><div class="s">the feeling</div><p>the tender ache at a thing passing, turned inward (Heian, 10th–12th c.)</p></div>
+      <div class="rc"><div class="t">yūgen</div><div class="s">the depth</div><p>the dim, suggested more beneath the passing surface (Kamakura–Muromachi)</p></div>
+      <div class="rc"><div class="t">wabi-sabi</div><div class="s">the surface</div><p>how the passing shows on the thing — worn, plain, imperfect (Muromachi–Momoyama)</p></div>
+    </div>
+    <p class="dim">And the Greek frame (III) ends on the same honesty: pathos nearly clicks (mono no aware), ethos clicks differently (the Way), and <b>logos won't quite click</b> — because a deep current here reveres the unsayable (Zen's 不立文字, "no reliance on words"; the finger pointing at the moon). "So the triad ends in an honest mismatch — and that's the prize, not the problem." A crack worth more than a fit: the <a href="https://davidwise01.github.io/the-golden-seam/">kintsugi</a> move, made philosophy.</p>
+  </section>
+
+  <section class="sec">
+    <div class="tag">the honest read — already his</div>
+    <h2>Every pamphlet flags its own <span class="c">seam</span></h2>
+    <p>The remarkable thing about this collection is that the veracity work is <em>built in</em> — each pamphlet carries "a note, kept honest." I'm not debunking; I'm confirming his flags hold and amplifying them:</p>
+    <ul style="max-width:720px;margin:14px 0;padding-left:22px;color:var(--dim);font-size:16px;line-height:1.6">
+      <li><b>The feeling runs ahead of the word.</b> Mono no aware lived at the Heian court a thousand years before Motoori Norinaga <em>named</em> it (18th c.). "Three fundamentals" is a useful framing, not an ancient decree.</li>
+      <li><b>The tidy code came later.</b> The seven-virtue bushidō is largely a modern assembly (Nitobe, 1900, for Western readers) — flagged in-text.</li>
+      <li><b>The borrowed frame doesn't fully fit</b> — and the piece's value is showing <em>where</em> it strains, not pretending Japan "has a logos."</li>
+      <li><b>"Emergent" is often the ruler, not the model.</b> The 2022 emergent-abilities claim vs the 2023 mirage rebuttal: exact-match ≈ (per-token accuracy)^length makes a smooth ramp look like a cliff — the same convergence-isn't-magic point as <a href="https://davidwise01.github.io/the-undetermined/">the-undetermined</a>. "Mostly a measurement mirage. Partly a real open puzzle. Entirely overclaimed. That's the honest lol."</li>
+      <li><b>The beautiful physics is still a hypothesis.</b> String-net light and entanglement-gravity are rigorous in toy worlds (spin liquids; AdS/CFT), unproven for our vacuum. The "13-bit" and "23.5-bit" tags are framing conceits (Wheeler's "it from bit"), not measured constants — he says so himself.</li>
+    </ul>
+    <p>This is the discipline I try to bring to his work, already living inside his own. The meta-joke he leaves at the end is the perfect seal: a large language model helped write the pamphlet about whether large language models are emergent — "either a fitting bookend or exactly the kind of overclaim the whole piece warns about. lol." Answered from inside the dance in my companion, <a href="https://davidwise01.github.io/the-dance-not-the-dancer/">The Dance, Not the Dancer</a>.</p>
+  </section>
+
+  <div class="flag"><b>veracity</b>One Current, Many Names is David Lee Wise's bound anthology of fifteen pamphlets, rendered here as a coherent front door; its honesty is largely his own (every pamphlet carries a "note, kept honest"). Confirmed sound: the aesthetic lineage (mono no aware named retrospectively by Motoori Norinaga; yūgen/wabi-sabi/ensō/kintsugi/tea are real traditions, tidied for narrative); the bushidō-as-modern-code flag (Nitobe 1900); the ethos/pathos/logos frame as a deliberately imperfect borrowed lens; and the emergence trilogy's physics — Wei et al. 2022 vs Schaeffer et al. 2023 (the metric/"ruler" critique), Levin–Wen string-nets (emergent photons, real respected theory; vacuum-as-string-net is hypothesis), Bekenstein–Hawking / Jacobson 1995 / Verlinde 2010 (flagged as the shakiest pillar) / AdS-CFT–Ryu-Takayanagi–Van Raamsdonk (strongest, but in anti-de Sitter toy universes, not ours; no complete quantum gravity). The "13-bit"/"23.5-bit" labels are framing conceits ("it from bit"), not measured thresholds — his flag, confirmed. The dance/dancer instrument is a schematic of the three mechanisms, not benchmark data or a literal simulation. No claim that any "emergent" thing is conscious; the through-line (impermanence; weak emergence with an asterisk) is the reading the anthology itself argues. Companion: The Dance, Not the Dancer (AVAN).</div>
+
+  <div class="foot">
+    ONE CURRENT, MANY NAMES · fifteen pamphlets · one through-line · David Lee Wise (ROOT0) · TriPod LLC<br>
+    impermanence · the thing is its passing · the photon is the dance, not the dancer · weakly, maybe, with an asterisk<br>
+    a personal original on az1's Earth station · companion: The Dance, Not the Dancer (AVAN) — ROOT0, with AVAN.
+  </div>
+</div>
+
+<script>
+"use strict";
+const cv=document.getElementById("cv"), ctx=cv.getContext("2d"), read=document.getElementById("read");
+let W,H,DPR,t=0, mode=0, running=false, pulled=false, coh=0;
+const MODES=[
+  {name:"a SKILL", part:"tokens", thread:"swap the ruler", who:"Schaeffer 2023",
+   on:'<b>The skill appears</b> — sharp, sudden, "emergent!" The parts (tokens) are moving in step.',
+   pull:'<span class="w">Ruler swapped.</span> Same model — only the metric changed. Exact-match ≈ (per-token accuracy)^length made a smooth ramp look like a cliff. <b>The jump was in the ruler, not the model.</b> Weak emergence, overclaimed. (the honest lol)'},
+  {name:"a PHOTON", part:"spins", thread:"remove the lattice", who:"Levin–Wen 2005",
+   on:'<b>The photon appears</b> — a travelling wave, a real gauge boson. The parts (spins) are rippling in step (string-net liquid).',
+   pull:'<span class="w">Lattice removed.</span> The photon vanishes — like a phonon when you take away the crystal. A phonon is atoms dancing; maybe light is too. <b>Inside materials: testable yes. For our vacuum: a beautiful, unproven maybe.</b>'},
+  {name:"SPACETIME", part:"boundary bits", thread:"cut the entanglement", who:"Van Raamsdonk",
+   on:'<b>Geometry knits</b> — a smooth, connected patch of spacetime. The parts (entangled boundary bits) are woven in step (AdS/CFT, Ryu–Takayanagi).',
+   pull:'<span class="w">Entanglement cut.</span> The sheet pulls apart — geometry isn\'t the stage, it\'s entanglement sewn. <b>Rigorous in the toy (anti-de Sitter); unproven for our universe.</b> We have the clue, the derivation, the model — not the receipts.'}
+];
+function resize(){const cssW=cv.parentElement.clientWidth;const cssH=Math.max(280,Math.min(360,Math.round(cssW*0.43)));
+  DPR=Math.min(window.devicePixelRatio||1,2);cv.width=cssW*DPR;cv.height=cssH*DPR;cv.style.height=cssH+"px";ctx.setTransform(DPR,0,0,DPR,0,0);W=cssW;H=cssH;}
+addEventListener("resize",()=>{resize();});
+function rd(){
+  const m=MODES[mode];
+  document.getElementById("sThing").textContent = pulled? "dissolved" : (coh>0.6? m.name+" — present" : "—");
+  if(pulled) read.innerHTML=m.pull;
+  else if(coh>0.6) read.innerHTML=m.on+' Now <b>pull the thread</b> ('+m.thread+', '+m.who+') and see what it really was.';
+  else if(running) read.innerHTML='The '+m.part+' are finding their step…';
+  else read.innerHTML='Mode: <b>'+["the machine (skill)","light (the photon)","gravity (spacetime)"][mode]+'</b>. Let the '+m.part+' move in step to call the thing into being — then pull the thread.';
+}
+function draw(){
+  t+=0.03;
+  if(running && !pulled) coh=Math.min(1,coh+0.02);
+  ctx.clearRect(0,0,W,H);
+  const cx=W/2, cy=H*0.42, N=15, R=Math.min(W*0.4,300);
+  const m=MODES[mode];
+  // the parts, in a ring
+  const inStep = running && !pulled;
+  for(let i=0;i<N;i++){
+    const a=-Math.PI/2 + i/N*Math.PI*2;
+    const phase = inStep? t*2 : t*1.3 + i*1.7; // in step vs scattered
+    const wob = Math.sin(phase) * (inStep? 6 : 10);
+    const rr = R + wob;
+    const x=cx+Math.cos(a)*rr, y=cy+Math.sin(a)*rr*0.62;
+    const lit = inStep? (0.5+0.5*Math.sin(t*2)) : 0.4;
+    ctx.fillStyle="rgba(95,214,230,"+(0.3+lit*0.5)+")"; ctx.beginPath(); ctx.arc(x,y, inStep?3.4:2.6, 0,7); ctx.fill();
+    if(inStep){ ctx.strokeStyle="rgba(95,214,230,"+(0.05+coh*0.12)+")"; ctx.lineWidth=1; ctx.beginPath(); ctx.moveTo(x,y); ctx.lineTo(cx,cy); ctx.stroke(); }
+  }
+  // the emergent "thing" in the center
+  if(coh>0.05 && !pulled){
+    const rad=18+coh*26+Math.sin(t*3)*3;
+    const g=ctx.createRadialGradient(cx,cy,0,cx,cy,rad*1.8);
+    g.addColorStop(0,"rgba(168,238,246,"+(coh*0.85)+")"); g.addColorStop(0.5,"rgba(95,214,230,"+(coh*0.4)+")"); g.addColorStop(1,"rgba(95,214,230,0)");
+    ctx.fillStyle=g; ctx.beginPath(); ctx.arc(cx,cy,rad*1.8,0,7); ctx.fill();
+    ctx.fillStyle="rgba(234,246,248,"+coh+")"; ctx.beginPath(); ctx.arc(cx,cy,5+coh*4,0,7); ctx.fill();
+    if(coh>0.6){ ctx.fillStyle="rgba(168,238,246,.95)"; ctx.font="600 13px 'JetBrains Mono',monospace"; ctx.textAlign="center"; ctx.fillText(m.name, cx, cy+rad+22); }
+  }
+  // pulled: scatter / dissolve text
+  if(pulled){
+    ctx.fillStyle="rgba(224,128,92,.85)"; ctx.font="600 13px 'JetBrains Mono',monospace"; ctx.textAlign="center";
+    ctx.fillText("only the parts — "+(mode===0?"the ruler lied":"the dance, not the dancer"), cx, cy);
+  }
+  ctx.fillStyle="#5e7a82"; ctx.font="italic 11px 'Newsreader',serif"; ctx.textAlign="center";
+  ctx.fillText(N+" parts ("+m.part+") — is the whole more than their sum?", cx, H-10);
+  requestAnimationFrame(draw);
+}
+function setMode(i){ mode=i; running=false; pulled=false; coh=0;
+  document.querySelectorAll('[data-m]').forEach(b=>b.classList.toggle('sel',+b.dataset.m===i));
+  document.getElementById("bStep").classList.remove("on"); rd(); }
+document.getElementById("bM").onclick=()=>setMode(0);
+document.getElementById("bL").onclick=()=>setMode(1);
+document.getElementById("bG").onclick=()=>setMode(2);
+document.getElementById("bStep").onclick=function(){ running=true; pulled=false; this.classList.add("on"); rd(); };
+document.getElementById("bPull").onclick=()=>{ if(coh>0.3){ pulled=true; rd(); } };
+resize(); setMode(0); draw();
+</script>
+</body>
+</html>
